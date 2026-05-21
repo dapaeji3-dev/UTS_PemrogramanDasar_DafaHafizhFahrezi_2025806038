@@ -1,0 +1,12 @@
+=== LAPORAN STATISTIK TEKS ===
+Jumlah Baris             : 2
+Jumlah Kata              : 10
+Jumlah Huruf Vokal       : 24
+Jumlah Huruf Konsonan    : 36
+
+=== GRAFIK FREKUENSI KATA ===
+halo         #
+dunia        #
+saya         #
+dafa         #
+hafizh       #
